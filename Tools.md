@@ -18,6 +18,12 @@
     * Install gollum-rugged_adapte. `sudo gem install gollum-rugged_adapter`
     * start gollum with command `gollum --adapter rugged `
 
+### Windows
+
+> Coming soon
+
+
+
 
 
     
