@@ -7,14 +7,14 @@ include sever parts.
     - Python
     - C/C++
     - Java
-    - MarkDown
+    - [[MarkDown|MarkDown]]
 
 + Computer Courses
     - CSAPP
     - AUPE
     - CLRS
 
-+ Tools Used
++ [[Tools Used|Tools]]
 
 + Daily Planning
 
