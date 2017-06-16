@@ -1,3 +1,5 @@
-#Python
+# Python
 
-##Basic syntax
+## Basic syntax
+
+This is a quick function `function()`
