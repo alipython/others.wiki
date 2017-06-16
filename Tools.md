@@ -22,7 +22,7 @@
 
 > Coming soon
 
-#### [Official Doc](#https://github.com/gollum/gollum/wiki/Installation)
+[Official Doc](#https://github.com/gollum/gollum/wiki/Installation)
 
 
 
