@@ -33,3 +33,11 @@ case 'a':
 }
 ```
 
+### loop
+```
+while(condition){}
+
+for(init; condition; expression){}
+
+for(var var1 in lst){}
+```
