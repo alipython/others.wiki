@@ -4,7 +4,7 @@ This wiki is used for my personal daily log and
 include sever parts.
 
 + Basic Programme syntax
-    - Python
+    - [[Python|Python]]
     - C/C++
     - Java
     - [[MarkDown|MarkDown]]
