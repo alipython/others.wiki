@@ -17,6 +17,8 @@ include sever parts.
 
 + [[Tools Used|Tools]]
 
++ [[dairy|dairy]]
+
 + Daily Planning
 
 + Snippets
