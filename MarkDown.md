@@ -1,9 +1,9 @@
-####  Tittle Size `# head1, ## head2` 
+####  Tittle Size: use `# head1, ## head2` 
 
 # head1
 ## head2
 
-### Blockquote `> information`  
+### Blockquote: use `> information`  
 > information
 
 ###  List `+ line1, 1. line2, - line3, *line4`    
@@ -12,14 +12,14 @@
 -  line3
 *  line4
 
-### Code Block  use  \`\`\` 
+### Code Block: use \```  
 ```
 int main(){
     return 0;
 }
 ```
 
-### Horizontal ` --- `
+### Horizontal: use `---`
 ---
 
 ### Link 
@@ -35,7 +35,11 @@ int main(){
 
     [GitHub2][id2] 
 
-### Anchor `[go to head1](#head1)`
++ direct link `<http://github.com>`
+
+<http://github.com>
+
+### Anchor: use `[go to head1](#head1)`
 
 [go to head1](#head1)
 
@@ -49,9 +53,18 @@ int main(){
     ![My Unicorn][id]   
 
 
+### Emphasis
++ Italic `_italic_,*italic*`
 
+_italic_
 
++ Bold `__bold__,**bold**`
 
+__bold__
+
++ Bold&Italic `___bold&italic___,***bold&italic***`
+
+___bold&italic___
 
 [id]:http://github.com/unicorn.png "name"
 [id2]:http://github.com/
@@ -60,6 +73,5 @@ int main(){
     
 
     
-
 
 
