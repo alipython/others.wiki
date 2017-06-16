@@ -1,5 +1,5 @@
 
-[internal-ref]
+![ss](https://github.com/unicorn.png)
 ***
 1. Hello1
 ```` 
@@ -9,4 +9,4 @@ int main(){
 }
 ````
 [GitHub](https://github.com/)
-[[my internal link|internal-ref]]
+[[my internal link|Python]]
