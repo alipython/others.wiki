@@ -8,6 +8,7 @@ include sever parts.
     - C/C++
     - Java
     - [[MarkDown|MarkDown]]
+    - JavaScript
 
 + Computer Courses
     - CSAPP
