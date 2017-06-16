@@ -1,4 +1,4 @@
-# head1
+# Content
 * [Gollum](##Gollum-install)
 
 1
@@ -37,9 +37,9 @@
 1
 1
 
-[a](#head1)
+[a](#Content)
 
-##Gollum-install
+## Gollum install
 
 * 
 
