@@ -4,11 +4,11 @@ This wiki is used for my personal daily log and
 include sever parts.
 
 + Basic Programme syntax
-    - [[Python|program/Python]]
+    - [[Python|Python]]
     - C/C++
     - Java
-    - [[MarkDown|program/MarkDown]]
-    - [[JavaScript|program/JavaScript]]
+    - [[MarkDown|MarkDown]]
+    - [[JavaScript|JavaScript]]
 
 + Computer Courses
     - CSAPP
