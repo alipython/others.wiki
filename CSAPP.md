@@ -7,13 +7,15 @@
 # MACHINE LEVEL
 
 ###### X86 Assembly
-+    AT&T `cmd src dst`
-+    Intel  `cmd dat src`
+-  Basci Difference
+    +    AT&T `cmd src dst`
+    +    Intel  `cmd dat src`
+- [X86 Assembly Wiki][assem wiki]
 
 -------------2017/06/18 更新------------------
 
 
-色泽揭肤色
 
 
 
+[assem wiki]:https://en.wikipedia.org/wiki/X86_assembly_language#Syntax
